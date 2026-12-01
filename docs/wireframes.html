@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tidefall Arcade — Low-fidelity wireframes</title>
+  <style>
+    :root { color-scheme: light; font-family: Arial, sans-serif; color: #242424; background: #f2f2f0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    header { position: sticky; top: 0; z-index: 2; padding: 18px max(20px, calc((100% - 1120px)/2)); border-bottom: 1px solid #d5d5d2; background: #f2f2f0ee; backdrop-filter: blur(8px); }
+    header h1 { margin: 0 0 6px; font-size: 19px; }
+    header p { margin: 0; color: #666; font-size: 12px; }
+    nav { display: flex; gap: 7px; overflow-x: auto; margin-top: 13px; padding-bottom: 3px; }
+    nav a { flex: 0 0 auto; padding: 7px 10px; border: 1px solid #c9c9c6; border-radius: 20px; color: #333; background: #fff; font-size: 10px; text-decoration: none; }
+    main { width: min(1120px, calc(100% - 32px)); margin: 24px auto 60px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; }
+    article { min-width: 0; padding: 17px; border: 1px solid #d0d0cc; border-radius: 12px; background: #fff; }
+    article h2 { margin: 0 0 4px; font-size: 14px; }
+    article > p { min-height: 28px; margin: 0 0 12px; color: #666; font-size: 10px; line-height: 1.5; }
+    .frame { min-height: 310px; padding: 10px; border: 1px solid #bdbdb8; background: #f6f6f4; }
+    .bar, .box, .line, .button, .circle, .tile { border: 1px solid #aaa; background: #e4e4e1; }
+    .bar { height: 24px; display: flex; align-items: center; justify-content: space-between; padding: 0 8px; font-size: 8px; }
+    .bar span:last-child { width: 30%; height: 6px; background: #aaa; }
+    .hero { display: grid; grid-template-columns: 1fr .8fr; gap: 8px; align-items: center; min-height: 115px; padding: 11px 6px; }
+    .line { height: 7px; width: 82%; margin: 7px 0; border: 0; background: #c9c9c6; }
+    .line.short { width: 55%; }
+    .line.tiny { width: 33%; }
+    .box { min-height: 64px; display: grid; place-items: center; color: #666; font-size: 9px; text-align: center; }
+    .box.art { min-height: 105px; font-size: 24px; }
+    .button { width: fit-content; min-width: 72px; min-height: 20px; display: inline-flex; align-items: center; justify-content: center; margin: 6px 4px 2px 0; padding: 0 8px; color: #444; font-size: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 7px; margin-top: 8px; }
+    .grid.two { grid-template-columns: repeat(2, 1fr); }
+    .grid .box { min-height: 66px; }
+    .row { display: flex; gap: 7px; margin: 8px 0; }
+    .row > .box { flex: 1; min-height: 32px; }
+    .columns { display: grid; grid-template-columns: 1.3fr .7fr; gap: 8px; }
+    .tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; max-width: 240px; margin: 13px auto; }
+    .tile { aspect-ratio: 1; display: grid; place-items: center; color: #666; font-size: 9px; }
+    .overlay { position: relative; }
+    .modal { position: absolute; inset: 62px 12% auto; padding: 16px; border: 1px solid #888; background: #fff; box-shadow: 0 8px 20px #0002; }
+    .circle { width: 34px; height: 34px; display: inline-grid; place-items: center; border-radius: 50%; font-size: 9px; }
+    .label { margin: 9px 0 5px; color: #666; font-size: 8px; font-weight: bold; letter-spacing: .5px; }
+    .input { height: 25px; padding: 7px; border: 1px solid #aaa; background: #fff; }
+    .rank { display: grid; grid-template-columns: 25px 1fr 1fr 35px; gap: 5px; align-items: center; min-height: 25px; border-bottom: 1px solid #ddd; font-size: 8px; }
+    @media (max-width: 700px) { main { grid-template-columns: 1fr; } .frame { min-height: 280px; } }
+    @media print { header { position: static; } main { display: block; } article { break-inside: avoid; margin-bottom: 12px; } }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Tidefall Arcade · Low-fidelity screen set</h1>
+    <p>Grayscale layout studies for the ten-screen syllabus. These are structural wireframes, not final visual designs.</p>
+    <nav aria-label="Jump to wireframe">
+      <a href="#home">01 Home</a><a href="#catalog">02 Catalog</a><a href="#details">03 Details</a><a href="#signin">04 Sign in</a><a href="#signup">05 Sign up</a><a href="#dashboard">06 Dashboard</a><a href="#gameplay">07 Gameplay</a><a href="#pause">08 Pause</a><a href="#leaderboard">09 Leaderboard</a><a href="#profile">10 Profile</a>
+    </nav>
+  </header>
+  <main>
+    <article id="home"><h2>01 · Landing / Home</h2><p>Orient the player, explain the arcade, and offer a direct route to exploration.</p><div class="frame"><div class="bar">TIDEFALL <span></span></div><div class="hero"><div><div class="line short"></div><div class="line"></div><div class="line"></div><div class="button">Explore games</div></div><div class="box art">Island art</div></div><div class="line tiny"></div><div class="grid"><div class="box">Featured game</div><div class="box">Featured game</div><div class="box">Featured game</div></div><div class="row"><div class="box">Personal best</div><div class="box">Recent scores</div></div></div></article>
+    <article id="catalog"><h2>02 · Game Catalog</h2><p>Compare game types and filter by the kind of play that fits the moment.</p><div class="frame"><div class="bar">TIDEFALL <span></span></div><div class="line short"></div><div class="line"></div><div class="row"><div class="button">All</div><div class="button">Strategy</div><div class="button">Arcade</div><div class="button">Puzzle</div></div><div class="grid"><div class="box">Art<br>Game title<br>Genre · pace</div><div class="box">Art<br>Game title<br>Genre · pace</div><div class="box">Art<br>Game title<br>Genre · pace</div></div><div class="row"><div class="box">Description + details action</div><div class="box">Description + details action</div><div class="box">Description + details action</div></div></div></article>
+    <article id="details"><h2>03 · Game Details</h2><p>Set expectations with the goal, pace, and a short guide before play.</p><div class="frame"><div class="bar">← All games <span></span></div><div class="hero"><div><div class="line tiny"></div><div class="line"></div><div class="line short"></div><div class="row"><div class="box">Pace</div><div class="box">Difficulty</div></div><div class="button">Play game</div></div><div class="box art">Game art</div></div><div class="columns"><div class="box">Quick guide<br>01 · Step<br>02 · Step<br>03 · Step</div><div class="box">Tip<br>Saved progress note</div></div></div></article>
+    <article id="signin"><h2>04 · Sign In (concept only)</h2><p>Optional syllabus concept. The current product does not have accounts or authentication.</p><div class="frame"><div class="bar">TIDEFALL <span></span></div><div class="box" style="max-width:290px;min-height:220px;margin:22px auto;padding:15px;display:block;text-align:left"><div class="line short"></div><div class="label">EMAIL</div><div class="input"></div><div class="label">PASSWORD</div><div class="input"></div><div class="button">Sign in</div><div class="line tiny"></div><div class="line short"></div></div></div></article>
+    <article id="signup"><h2>05 · Sign Up (concept only)</h2><p>Do not collect credentials without a backend, privacy requirements, and approval.</p><div class="frame"><div class="bar">TIDEFALL <span></span></div><div class="box" style="max-width:290px;min-height:240px;margin:15px auto;padding:14px;display:block;text-align:left"><div class="line short"></div><div class="label">PLAYER NAME</div><div class="input"></div><div class="label">EMAIL</div><div class="input"></div><div class="label">PASSWORD</div><div class="input"></div><div class="button">Create account</div></div></div></article>
+    <article id="dashboard"><h2>06 · Player Dashboard</h2><p>Summarize activity and make the next useful action easy to find.</p><div class="frame"><div class="bar">TIDEFALL <span></span></div><div class="row"><div class="circle">A</div><div class="box">Player greeting + profile</div></div><div class="grid two"><div class="box">Games played</div><div class="box">Personal best</div></div><div class="box" style="min-height:100px;margin-top:8px">Recent activity / scores<br><br>Game · Date · Score</div><div class="button">Explore games</div></div></article>
+    <article id="gameplay"><h2>07 · Gameplay</h2><p>Keep the objective and feedback visible while making the primary action obvious.</p><div class="frame"><div class="bar">← Leave <span>Timer · Score</span></div><div class="row"><div class="box">Game objective</div><div class="box">Round status</div></div><div class="box art" style="min-height:150px">Interactive playfield<br><br>Large, clear touch targets</div><div class="row"><div class="button">Pause</div><div class="box">Instructions / status</div></div></div></article>
+    <article id="pause"><h2>08 · Pause Menu</h2><p>Offer a safe pause, a clear resume action, and a deliberate exit.</p><div class="frame overlay"><div class="bar">Game paused <span>Score</span></div><div class="box art">Game behind overlay</div><div class="modal"><div class="line short"></div><div class="line"></div><div class="button">Resume game</div><div class="button">Restart round</div><div class="button">Leave game</div></div></div></article>
+    <article id="leaderboard"><h2>09 · Leaderboard</h2><p>Make rank, player, game, and score scannable; explain local-only storage.</p><div class="frame"><div class="bar">TIDEFALL <span></span></div><div class="line short"></div><div class="line"></div><div class="row"><div class="button">All games</div><div class="button">This device</div></div><div class="box" style="padding:10px"><div class="rank"><b>Rank</b><b>Player</b><b>Game</b><b>Score</b></div><div class="rank"><span>01</span><span>Player</span><span>Reef Rush</span><b>120</b></div><div class="rank"><span>02</span><span>Player</span><span>Memory</span><b>95</b></div><div class="rank"><span>03</span><span>Player</span><span>Island</span><b>82</b></div></div><div class="line short"></div></div></article>
+    <article id="profile"><h2>10 · Profile &amp; Settings</h2><p>Keep identity lightweight and make preferences and progress easy to manage.</p><div class="frame"><div class="bar">TIDEFALL <span></span></div><div class="row"><div class="circle">A</div><div class="box">Player name + edit</div></div><div class="label">DISPLAY NAME</div><div class="input"></div><div class="row"><div class="box">Light / dark theme</div><div class="box">Local data note</div></div><div class="box" style="min-height:80px">Recent scores and profile settings</div><div class="button">Save preferences</div></div></article>
+  </main>
+</body>
+</html>
