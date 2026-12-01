@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="760" viewBox="0 0 1440 760" fill="none">
+  <defs>
+    <linearGradient id="sea" x1="936" y1="157" x2="1200" y2="471" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#75CBA9"/>
+      <stop offset="1" stop-color="#143B39"/>
+    </linearGradient>
+    <linearGradient id="sand" x1="980" y1="274" x2="1163" y2="389" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8DFA9"/>
+      <stop offset="1" stop-color="#E8B978"/>
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="760" rx="28" fill="#F7F5EB"/>
+  <path d="M0 0h1440v14H0z" fill="#143B39"/>
+
+  <rect x="64" y="44" width="1312" height="76" rx="20" fill="#FFFDF7" stroke="#E2E8DE"/>
+  <circle cx="106" cy="82" r="20" fill="#D8F2E5"/>
+  <path d="m106 68 4 9 10 2-7 7 2 10-9-5-9 5 2-10-7-7 10-2 4-9Z" fill="#143B39"/>
+  <text x="140" y="79" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="21" font-weight="800" letter-spacing="1">tidefall</text>
+  <text x="141" y="99" fill="#68807A" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="700" letter-spacing="2.3">ARCADE</text>
+  <rect x="570" y="62" width="88" height="40" rx="20" fill="#143B39"/>
+  <text x="593" y="87" fill="#F7F5EB" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">Home</text>
+  <text x="690" y="87" fill="#526A63" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">Explore</text>
+  <text x="784" y="87" fill="#526A63" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">Leaderboard</text>
+  <text x="922" y="87" fill="#526A63" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="600">My profile</text>
+  <circle cx="1280" cy="82" r="20" fill="#F1F4EB"/>
+  <circle cx="1327" cy="82" r="20" fill="#D8F2E5"/>
+  <text x="1321" y="87" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="800">P</text>
+
+  <rect x="64" y="146" width="1312" height="356" rx="28" fill="#EEF4E9"/>
+  <text x="106" y="196" fill="#558A76" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="2.5">YOUR NEXT LITTLE ESCAPE</text>
+  <text x="104" y="268" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-2">Find your fun</text>
+  <text x="104" y="326" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="54" font-weight="800" letter-spacing="-2">below the <tspan fill="#438F78" font-style="italic">surface.</tspan></text>
+  <text x="107" y="367" fill="#5B7069" font-family="Inter,Arial,sans-serif" font-size="16">A pocket-sized world of island strategy, quick reflexes,</text>
+  <text x="107" y="391" fill="#5B7069" font-family="Inter,Arial,sans-serif" font-size="16">and clever little puzzles. Pick a game. Make a splash.</text>
+  <rect x="106" y="423" width="177" height="48" rx="24" fill="#143B39"/>
+  <text x="128" y="453" fill="#FFFDF7" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">Explore the arcade</text>
+  <rect x="294" y="423" width="146" height="48" rx="24" fill="#FFFDF7"/>
+  <text x="319" y="453" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700">How it works</text>
+
+  <circle cx="1080" cy="324" r="148" fill="url(#sea)"/>
+  <path d="M934 353c42-25 82-27 122-8 43 20 85 17 127-9 22-13 40-17 55-16v80H934v-47Z" fill="#68BBA1" opacity=".8"/>
+  <path d="M944 385c38-19 76-19 114 0 44 21 87 16 131-14 17-11 34-17 49-18v47H944v-15Z" fill="#A4DEC5" opacity=".88"/>
+  <ellipse cx="1080" cy="320" rx="101" ry="55" transform="rotate(-13 1080 320)" fill="url(#sand)"/>
+  <path d="M1010 322c26-12 54-16 82-11 25 4 48 2 72-8-17 22-39 38-66 46-36 11-68 6-94-11 0-5 2-11 6-16Z" fill="#D7A968"/>
+  <path d="M1043 289c-1-20 8-36 28-46-5 17-4 32 2 47m10-1c11-19 27-29 48-29-13 12-22 26-26 42" stroke="#557F58" stroke-width="8" stroke-linecap="round"/>
+  <path d="M1045 290c-13-14-29-18-48-11 17 4 29 14 39 28m52-23c5-16 16-26 34-29-7 14-10 27-8 41" fill="#438F68"/>
+  <circle cx="954" cy="271" r="8" fill="#FFE9B7"/>
+  <circle cx="1200" cy="292" r="6" fill="#FF886E"/>
+  <circle cx="1176" cy="394" r="9" fill="#D8F2E5"/>
+  <path d="m1220 224 4 9 10 2-7 7 2 10-9-5-9 5 2-10-7-7 10-2 4-9Z" fill="#FFF4D8"/>
+
+  <text x="67" y="548" fill="#558A76" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="800" letter-spacing="2.5">A LITTLE SOMETHING FOR EVERY MOOD</text>
+  <text x="66" y="587" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="27" font-weight="800">Choose your kind of play.</text>
+  <rect x="64" y="610" width="416" height="116" rx="20" fill="#FFFDF7" stroke="#E2E8DE"/>
+  <rect x="80" y="626" width="82" height="82" rx="16" fill="#DCEBDD"/>
+  <path d="m95 675 24-28 25 28H95Z" fill="#6A9771"/>
+  <path d="M103 675v-17h11v17" fill="#F7F5EB"/>
+  <text x="182" y="652" fill="#81928A" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">STRATEGY</text>
+  <text x="182" y="679" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">Island Survival</text>
+  <text x="182" y="700" fill="#64766E" font-family="Inter,Arial,sans-serif" font-size="12">Build a sanctuary. Beat the tide.</text>
+
+  <rect x="512" y="610" width="416" height="116" rx="20" fill="#FFFDF7" stroke="#E2E8DE"/>
+  <rect x="528" y="626" width="82" height="82" rx="16" fill="#D6ECE5"/>
+  <circle cx="569" cy="666" r="20" fill="#53A89A"/>
+  <path d="M550 666c14-13 29-13 43 0-14 13-29 13-43 0Z" fill="#F7F5EB"/>
+  <circle cx="575" cy="665" r="2.5" fill="#143B39"/>
+  <text x="630" y="652" fill="#81928A" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">ARCADE</text>
+  <text x="630" y="679" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">Reef Rush</text>
+  <text x="630" y="700" fill="#64766E" font-family="Inter,Arial,sans-serif" font-size="12">Quick reflexes. Big splash.</text>
+
+  <rect x="960" y="610" width="416" height="116" rx="20" fill="#FFFDF7" stroke="#E2E8DE"/>
+  <rect x="976" y="626" width="82" height="82" rx="16" fill="#F5E5D6"/>
+  <path d="M1000 688v-29l17-19 17 19v29h-34Z" fill="#E79573"/>
+  <path d="M1010 688v-18h14v18" fill="#FFF4D8"/>
+  <path d="M1004 659h26" stroke="#FFF4D8" stroke-width="3"/>
+  <text x="1078" y="652" fill="#81928A" font-family="Inter,Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">PUZZLE</text>
+  <text x="1078" y="679" fill="#143B39" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="800">Lighthouse Memory</text>
+  <text x="1078" y="700" fill="#64766E" font-family="Inter,Arial,sans-serif" font-size="12">Find every hidden pair.</text>
+</svg>
