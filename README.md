@@ -2,6 +2,12 @@
 
 A responsive ocean-themed mini-game arcade and UX portfolio project. Players can explore three games, read a quick guide, play, and review scores saved in their browser.
 
+**Live demo:** [tidefall-arcade.vercel.app](https://tidefall-arcade.vercel.app/)
+
+**Source repository:** [AmjadAzward/tidefall-arcade](https://github.com/AmjadAzward/tidefall-arcade)
+
+The requested repository rename to `AmjadAzward/Datheon-UI-UX-Design-AI-Prototyping` is still pending.
+
 ## Project
 
 **Design question:** How might a small arcade make it easy to discover a game, understand it before starting, and return to personal progress without requiring an account?
@@ -48,7 +54,7 @@ The project is configured for Vercel with `vercel.json`. Import the GitHub repos
 - Build command: `npm run build`
 - Output directory: `dist`
 
-The source has not been published or deployed by this README. Add the public repository URL and live URL here after those deployments are completed.
+The production deployment is live at [tidefall-arcade.vercel.app](https://tidefall-arcade.vercel.app/). The Vercel project was deployed directly from the local source; Git-based automatic deployments can be connected after the repository rename.
 
 ## Project structure
 

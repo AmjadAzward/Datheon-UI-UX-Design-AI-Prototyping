@@ -4,6 +4,8 @@
 
 Tidefall Arcade is a responsive, browser-based collection of three short ocean-themed games. This project combines a working React prototype with the research and design artifacts that explain its experience.
 
+**Live prototype:** [tidefall-arcade.vercel.app](https://tidefall-arcade.vercel.app/)
+
 | | |
 |---|---|
 | **Brief** | Help players discover a mini-game, understand it before starting, play without friction, and keep track of their own progress. |
