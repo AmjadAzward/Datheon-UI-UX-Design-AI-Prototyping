@@ -16,6 +16,8 @@
   --line: #e2e8de;
   --deep: #143b39;
   --deep-2: #1b514c;
+  --nav-active-bg: #143b39;
+  --nav-active-fg: #f7fbf5;
   --mint: #c9ead8;
   --mint-strong: #75cba9;
   --coral: #ff886e;
@@ -51,6 +53,8 @@ button:focus-visible, input:focus-visible { outline: 3px solid #65bda7; outline-
   --line: #31534c;
   --deep: #d8f2e5;
   --deep-2: #b7e5d0;
+  --nav-active-bg: #d8f2e5;
+  --nav-active-fg: #173a39;
   --mint: #254c42;
   --mint-strong: #73cfad;
   --coral: #ff9a82;
@@ -76,7 +80,7 @@ button:focus-visible, input:focus-visible { outline: 3px solid #65bda7; outline-
 .main-nav { display: flex; align-items: center; gap: 6px; padding: 5px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); }
 .main-nav button { padding: 9px 16px; border: 0; border-radius: 99px; color: var(--ink-soft); background: transparent; font-size: 12px; font-weight: 600; cursor: pointer; transition: .2s ease; }
 .main-nav button:hover { color: var(--ink); background: var(--surface-soft); }
-.main-nav button.active { color: #f7fbf5; background: var(--deep); }
+.main-nav button.active { color: var(--nav-active-fg); background: var(--nav-active-bg); }
 .header-tools { display: flex; align-items: center; gap: 11px; }
 .icon-button { width: 39px; height: 39px; display: grid; place-items: center; border: 1px solid var(--line); border-radius: 50%; color: var(--ink); background: var(--surface); font-size: 17px; cursor: pointer; transition: transform .18s ease, border-color .18s ease; }
 .icon-button:hover { transform: translateY(-2px); border-color: var(--mint-strong); }
