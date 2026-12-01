@@ -11,9 +11,9 @@ Discover quick, thoughtful mini-games, play at your own pace, and keep your pers
 [![Vite](https://img.shields.io/badge/Built%20with-Vite-7657E8?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
 [![Repository](https://img.shields.io/badge/GitHub-Source-202832?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AmjadAzward/Datheon-UI-UX-Design-AI-Prototyping)
 
-<img src="./docs/images/tidefall-arcade-preview.svg" alt="Illustrated Tidefall Arcade homepage preview with navigation, island artwork, and game cards" width="100%">
+<img src="./docs/a1.png" alt="Tidefall Arcade homepage screenshot in dark theme" width="100%">
 
-<sub>Project preview artwork, not a screenshot of the live application.</sub>
+<sub>Homepage screenshot in dark theme.</sub>
 
 </div>
 
@@ -76,8 +76,7 @@ The production site is live at [tidefall-arcade.vercel.app](https://tidefall-arc
 ```text
 tidefall/
 ├── docs/
-│   ├── images/
-│   │   └── tidefall-arcade-preview.svg
+│   ├── a1.png
 │   ├── design-system.md
 │   ├── ux-case-study.md
 │   └── wireframes.html
